@@ -9,6 +9,7 @@ props:
     heading:
       type: heading
       title: 'Heading'
+      default: { size: lg }
       examples:
         title: 'Brands we trust'
         size: lg
@@ -45,6 +46,7 @@ props:
       type: scheme
       title: 'Color Scheme'
       apply: true
+      default: offset
       examples: offset
     spacing:
       type: spacing

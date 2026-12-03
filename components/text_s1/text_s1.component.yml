@@ -17,6 +17,7 @@ props:
       enum:
         - left
         - center
+      default: left
       examples:
         - left
     links:

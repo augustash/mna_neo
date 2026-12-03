@@ -30,6 +30,7 @@ props:
       enum:
         - left
         - right
+      default: right
       examples:
         - right
     links:

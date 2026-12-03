@@ -38,12 +38,14 @@ props:
       enum:
         - left
         - right
+      default: left
       examples:
         - left
     scheme:
       type: scheme
       title: 'Color Scheme'
       apply: true
+      default: offset
       examples: offset
 slots:
   form:

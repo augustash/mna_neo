@@ -19,6 +19,7 @@ props:
       type: scheme
       title: 'Color Scheme'
       apply: true
+      default: primary_solid
       examples: primary_solid
 slots:
   form:
